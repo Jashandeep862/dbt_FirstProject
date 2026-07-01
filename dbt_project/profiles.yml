@@ -1,0 +1,32 @@
+dbt_complete_project:
+  outputs:
+    dev:
+      account: btgzwlj-kw91262
+      database: dbt_tutorial
+      password: ""
+      role: ACCOUNTADMIN
+      schema: public
+      threads: 10
+      type: snowflake
+      user: jashandeep862
+      warehouse: COMPUTE_WH
+  target: dev
+dbt_project:
+  outputs:
+    dev:
+      catalog: dbt_anshlamba_dev
+      host: dbc-6e9ffcca-b67e.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/8d7c2f707b5b411b
+      schema: default
+      threads: 1
+      token: ""
+      type: databricks
+    prod:
+      catalog: dbt_anshlamba_prod
+      host: dbc-6e9ffcca-b67e.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/8d7c2f707b5b411b
+      schema: default
+      threads: 1
+      token: ""
+      type: databricks
+  target: dev
